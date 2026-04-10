@@ -5,7 +5,7 @@
 ** secured
 */
 
-#include "./include/hashtable.h"
+#include "../include/hashtable.h"
 
 char *look_in_list(elem_t *element, int key)
 {

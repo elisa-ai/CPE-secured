@@ -5,7 +5,7 @@
 ** secured
 */
 
-#include "./include/hashtable.h"
+#include "../include/hashtable.h"
 
 void delete_hashtable(hashtable_t *ht)
 {

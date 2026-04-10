@@ -7,16 +7,16 @@
 
 CFLAGS  =       -g -ggdb -g3
 
-SRC	=	hash.c 					\
-		new_hashtable.c 		\
-		delete_hashtable.c		\
-		nbrlen.c				\
-		my_compute_power_rec.c	\
-		ht_dump.c				\
-		ht_insert.c				\
-		ht_search.c				\
-		ht_delete.c				\
-		mini_printf.c
+SRC	=	src/hash.c 					\
+		src/new_hashtable.c 		\
+		src/delete_hashtable.c		\
+		src/nbrlen.c				\
+		src/my_compute_power_rec.c	\
+		src/ht_dump.c				\
+		src/ht_insert.c				\
+		src/ht_search.c				\
+		src/ht_delete.c				\
+		src/mini_printf.c
 
 OBJ	=	$(SRC:.c=.o)
 
@@ -32,7 +32,7 @@ $(NAME):        $(OBJ)
 	ar rc $(NAME) $(OBJ)
 
 compile:re
-	$(CC) -o $(COMPILE) $(OBJ) ./main.c -I./include -L./ -lhashtable $(CFLAGS)
+	$(CC) -o $(COMPILE) $(OBJ) ./main.c -I../include -L./ -lhashtable $(CFLAGS)
 
 clean:
 	rm -f $(OBJ)

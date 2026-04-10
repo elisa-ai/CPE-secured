@@ -5,7 +5,7 @@
 ** mini_printf
 */
 
-#include "./include/hashtable.h"
+#include "../include/hashtable.h"
 
 void my_putchar(char c)
 {

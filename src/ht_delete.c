@@ -5,7 +5,7 @@
 ** secured
 */
 
-#include "./include/hashtable.h"
+#include "../include/hashtable.h"
 
 int del_in_list(elem_t *element, int key)
 {

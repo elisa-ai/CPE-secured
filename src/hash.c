@@ -5,7 +5,7 @@
 ** secured
 */
 
-#include "./include/hashtable.h"
+#include "../include/hashtable.h"
 
 int hash(char *key, int len)
 {

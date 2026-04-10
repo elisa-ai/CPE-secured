@@ -5,7 +5,7 @@
 ** secured
 */
 
-#include "./include/hashtable.h"
+#include "../include/hashtable.h"
 
 void display_element(elem_t *element)
 {
